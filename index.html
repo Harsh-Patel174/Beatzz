@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beatzz — Music Streaming &amp; Offline Player for Android</title>
+  <meta
+    name="description"
+    content="Download Beatzz APK (v1.0) for Android. Built in Kotlin with offline downloads, multi-source search, curated music collections, and a sleek home screen widget."
+  />
+  <meta property="og:title" content="Beatzz for Android — Official APK Download" />
+  <meta
+    property="og:description"
+    content="Stream trending tracks, save songs for offline listening, and control playback from your home screen. Native Kotlin Android app."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/webp" href="./assets/logo.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Beatzz Home">
+        <img src="./assets/logo.webp" alt="Beatzz App Logo" class="brand-logo" width="38" height="38" />
+        <span class="brand-name">Beatzz</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#install">Install Guide</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="./downloads/Beatzz.apk"
+          download="Beatzz.apk"
+          class="btn btn-primary btn-sm js-download-trigger"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Download APK</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Native Kotlin App • Android 7.0+ • v1.0</span>
+          </div>
+
+          <h1>
+            Your music, <span class="text-gradient">offline &amp; effortless</span> on Android.
+          </h1>
+
+          <p class="hero-subtitle">
+            Stream trending tracks, discover favorite artists, browse mood-based music collections,
+            and save songs for offline playback — wrapped in a clean Material You dark interface.
+          </p>
+
+          <div class="hero-cta-row">
+            <a
+              href="./downloads/Beatzz.apk"
+              download="Beatzz.apk"
+              class="btn btn-primary btn-lg js-download-trigger"
+              id="heroDownloadBtn"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Beatzz.apk</span>
+              <span class="btn-meta">27.3 MB</span>
+            </a>
+
+            <a href="#install" class="btn btn-secondary btn-lg">
+              How to Install
+            </a>
+          </div>
+
+          <dl class="specs-strip" aria-label="APK Specifications">
+            <div class="spec-item">
+              <dt>Version</dt>
+              <dd>v1.0 (Build 1)</dd>
+            </div>
+            <div class="spec-item">
+              <dt>File Size</dt>
+              <dd>27.34 MB</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Compatibility</dt>
+              <dd>Android 7.0+ (API 24)</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Architecture</dt>
+              <dd>Universal (ARM64 / v7 / x86)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="waveform-backdrop" aria-hidden="true">
+            <div class="wave-ring wave-ring-1"></div>
+            <div class="wave-ring wave-ring-2"></div>
+          </div>
+
+          <div class="phone-showcase">
+            <div class="phone-frame">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <img
+                src="./assets/screen-home.jpg"
+                alt="Beatzz Home Screen showing favorite artists and trending tracks"
+                id="heroPhoneImage"
+                class="phone-screen"
+              />
+            </div>
+
+            <div class="screen-switcher" role="tablist" aria-label="Preview app screens">
+              <button type="button" class="switch-pill is-active" data-src="./assets/screen-home.jpg" data-alt="Beatzz Home Screen showing favorite artists and trending tracks" role="tab" aria-selected="true">Home</button>
+              <button type="button" class="switch-pill" data-src="./assets/screen-search.jpg" data-alt="Beatzz Search Screen with Featured, Audius, and Openverse sources" role="tab" aria-selected="false">Search</button>
+              <button type="button" class="switch-pill" data-src="./assets/screen-discover.jpg" data-alt="Beatzz Discover feed with Popular Hindi Songs, Trending English Songs, and New Releases" role="tab" aria-selected="false">Discover</button>
+              <button type="button" class="switch-pill" data-src="./assets/screen-collections.jpg" data-alt="Beatzz Music Collections grid with Romantic Ballads, Party Anthems, and more" role="tab" aria-selected="false">Collections</button>
+              <button type="button" class="switch-pill" data-src="./assets/screen-widget.jpg" data-alt="Beatzz Android home screen playback widget" role="tab" aria-selected="false">Widget</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Why Beatzz</span>
+          <h2>Crafted in Kotlin for smooth daily listening</h2>
+          <p>
+            Every screen is designed around speed, clean dark-mode ergonomics, and quick access to the tracks you love.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+            </div>
+            <h3>One-Tap Offline Downloads</h3>
+            <p>
+              Save songs straight from Trending Now or search results and jump to your Offline tab anytime without mobile data.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </div>
+            <h3>Multi-Source Search &amp; Voice</h3>
+            <p>
+              Filter results across Featured, Audius, and Openverse catalogs, or tap the microphone for hands-free voice search.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                <rect x="14" y="14" width="7" height="7" rx="1.5" />
+              </svg>
+            </div>
+            <h3>Curated Music Collections</h3>
+            <p>
+              Explore themed playlists including Romantic Ballads, Party Anthems, Emotional Soul, Rap &amp; Desi Beats, Classic Gold, and Gujarati Garba.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="6" width="20" height="12" rx="3" />
+                <polygon points="10 9.5 15 12 10 14.5 10 9.5" />
+              </svg>
+            </div>
+            <h3>Android Home Screen Widget</h3>
+            <p>
+              Control playback right from your wallpaper with a sleek dark pill widget showing album art, track info, and skip/pause buttons.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18V5l12-2v13" />
+                <circle cx="6" cy="18" r="3" />
+                <circle cx="18" cy="16" r="3" />
+              </svg>
+            </div>
+            <h3>Trending &amp; Favorite Artists</h3>
+            <p>
+              Jump directly into your favorite artists and browse Popular Hindi Songs, Trending English Songs, and New Releases.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3>Pure Kotlin Performance</h3>
+            <p>
+              Built natively in Kotlin with persistent mini-player controls, smooth scrolling, and a compact 27.3 MB universal APK.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Gallery -->
+    <section id="screenshots" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">App Preview</span>
+          <h2>Inside the Beatzz UI</h2>
+          <p>Click any screenshot below to inspect it in full size.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot-card" data-lightbox="./assets/screen-home.jpg" data-caption="Home Feed — Quick filters (All, Music, Offline, For You), favorite artists, and Trending Now with mini-player">
+            <img src="./assets/screen-home.jpg" alt="Beatzz Home Feed" loading="lazy" />
+            <figcaption>
+              <strong>Home &amp; Trending</strong>
+              <span>Favorite artists &amp; quick filters</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lightbox="./assets/screen-search.jpg" data-caption="Search — Instant results across All, Featured, Audius, and Openverse with voice input and direct download icons">
+            <img src="./assets/screen-search.jpg" alt="Beatzz Search Screen" loading="lazy" />
+            <figcaption>
+              <strong>Smart Search</strong>
+              <span>Featured, Audius &amp; Openverse</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lightbox="./assets/screen-discover.jpg" data-caption="Discovery — Horizontal shelves for Popular Hindi Songs, Trending English Songs, and New Releases">
+            <img src="./assets/screen-discover.jpg" alt="Beatzz Discovery Shelves" loading="lazy" />
+            <figcaption>
+              <strong>Curated Charts</strong>
+              <span>Hindi, English &amp; New Releases</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lightbox="./assets/screen-collections.jpg" data-caption="Music Collections — Romantic Ballads, Party Anthems, Emotional Soul, Rap & Desi Beats, Classic Gold, and Gujarati Garba">
+            <img src="./assets/screen-collections.jpg" alt="Beatzz Music Collections" loading="lazy" />
+            <figcaption>
+              <strong>Mood Collections</strong>
+              <span>Curated genre &amp; vibe packs</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lightbox="./assets/screen-widget.jpg" data-caption="Home Screen Widget — Compact Material You playback controls right on your Android launcher">
+            <img src="./assets/screen-widget.jpg" alt="Beatzz Home Screen Widget" loading="lazy" />
+            <figcaption>
+              <strong>Home Widget</strong>
+              <span>Quick launcher controls</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install Guide -->
+    <section id="install" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Quick Setup</span>
+          <h2>How to install Beatzz on your Android phone</h2>
+          <p>Installing an APK directly takes less than a minute.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Download the APK</h3>
+            <p>
+              Tap any <strong>Download Beatzz.apk</strong> button on this page to save the installer file (27.3 MB) to your device.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Allow App Installation</h3>
+            <p>
+              Open the downloaded file from your browser or Files app. If prompted, enable <strong>Install unknown apps</strong> for that app in Android Settings.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Install &amp; Start Listening</h3>
+            <p>
+              Tap <strong>Install</strong>, open Beatzz from your app drawer, and optionally add the Beatzz playback widget to your home screen.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Why does Android show a warning when installing an APK?</summary>
+            <p>
+              Android shows a standard prompt whenever an app is installed directly from a website instead of the Google Play Store. Allow installation from your browser or Files app to proceed.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Which Android devices are supported?</summary>
+            <p>
+              Beatzz supports Android 7.0 (Nougat, API 24) and newer, and ships as a universal APK covering <code>arm64-v8a</code>, <code>armeabi-v7a</code>, <code>x86</code>, and <code>x86_64</code> devices.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need to uninstall anything before updating later?</summary>
+            <p>
+              As long as future updates are signed with the same release key, you can install newer Beatzz APKs right over your existing installation without losing saved preferences.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/logo.webp" alt="Beatzz Logo" width="28" height="28" />
+        <span>Beatzz</span>
+        <span class="footer-dot" aria-hidden="true">&bull;</span>
+        <span class="footer-note">Built in Kotlin for Android</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#install">Install Guide</a>
+        <a href="./downloads/Beatzz.apk" download="Beatzz.apk" class="js-download-trigger">Download APK</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog" aria-label="Screenshot preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
