@@ -91,7 +91,7 @@
   // Download feedback toast
   downloadTriggers.forEach((link) => {
     link.addEventListener("click", () => {
-      showToast("Downloading Beatzz.apk (27.34 MB)...");
+      showToast("Downloading Beatzz.apk (27.41 MB)...");
     });
   });
 })();
