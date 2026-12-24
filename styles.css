@@ -183,28 +183,6 @@ code {
   gap: 56px;
 }
 
-.pill-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  padding: 7px 14px;
-  border-radius: var(--radius-pill);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  color: #d0d0d6;
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-  font-size: 0.8rem;
-  font-weight: 500;
-  margin-bottom: 24px;
-}
-
-.pulse-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-}
-
 .hero h1 {
   margin: 0 0 18px;
   font-size: clamp(2.25rem, 4.3vw, 3.35rem);
@@ -321,12 +299,14 @@ code {
 
 /* Screenshots Gallery */
 .gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 18px;
 }
 
 .shot-card {
+  flex: 0 0 calc((100% - 72px) / 5);
   margin: 0;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -622,8 +602,8 @@ code {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .gallery-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  .shot-card {
+    flex: 0 0 calc((100% - 36px) / 3);
   }
 }
 
@@ -638,7 +618,7 @@ code {
     grid-template-columns: 1fr;
   }
 
-  .gallery-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .shot-card {
+    flex: 0 0 calc((100% - 18px) / 2);
   }
 }
