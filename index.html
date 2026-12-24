@@ -18,25 +18,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
-  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
-
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#top" class="brand" aria-label="Beatzz Home">
-        <img src="./assets/logo.webp" alt="Beatzz App Logo" class="brand-logo" width="38" height="38" />
+        <img src="./assets/logo.webp" alt="Beatzz App Logo" class="brand-logo" width="34" height="34" />
         <span class="brand-name">Beatzz</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#screenshots">App Preview</a>
         <a href="#features">Features</a>
-        <a href="#screenshots">Screenshots</a>
         <a href="#install">Install Guide</a>
       </nav>
 
@@ -64,11 +61,11 @@
         <div class="hero-copy">
           <div class="pill-badge">
             <span class="pulse-dot" aria-hidden="true"></span>
-            <span>Native Kotlin App • Android 7.0+ • v2.0</span>
+            <span>Native Kotlin App &bull; Android 7.0+ &bull; v2.0</span>
           </div>
 
           <h1>
-            Your music, <span class="text-gradient">offline &amp; effortless</span> on Android.
+            Your music, <span class="text-accent">offline &amp; effortless</span> on Android.
           </h1>
 
           <p class="hero-subtitle">
@@ -83,7 +80,7 @@
               class="btn btn-primary btn-lg js-download-trigger"
               id="heroDownloadBtn"
             >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
                 <polyline points="7 10 12 15 17 10" />
                 <line x1="12" y1="15" x2="12" y2="3" />
@@ -118,30 +115,66 @@
         </div>
 
         <div class="hero-visual">
-          <div class="waveform-backdrop" aria-hidden="true">
-            <div class="wave-ring wave-ring-1"></div>
-            <div class="wave-ring wave-ring-2"></div>
+          <div class="phone-frame">
+            <img
+              src="./assets/screen-home.jpg"
+              alt="Beatzz Home Screen showing favorite artists and trending tracks"
+              class="phone-screen"
+            />
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="phone-showcase">
-            <div class="phone-frame">
-              <div class="phone-notch" aria-hidden="true"></div>
-              <img
-                src="./assets/screen-home.jpg"
-                alt="Beatzz Home Screen showing favorite artists and trending tracks"
-                id="heroPhoneImage"
-                class="phone-screen"
-              />
-            </div>
+    <!-- Screenshots Gallery -->
+    <section id="screenshots" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">App Preview</span>
+          <h2>Inside the Beatzz UI</h2>
+          <p>Click any screenshot below to inspect it in full size.</p>
+        </div>
 
-            <div class="screen-switcher" role="tablist" aria-label="Preview app screens">
-              <button type="button" class="switch-pill is-active" data-src="./assets/screen-home.jpg" data-alt="Beatzz Home Screen showing favorite artists and trending tracks" role="tab" aria-selected="true">Home</button>
-              <button type="button" class="switch-pill" data-src="./assets/screen-search.jpg" data-alt="Beatzz Search Screen with Featured, Audius, and Openverse sources" role="tab" aria-selected="false">Search</button>
-              <button type="button" class="switch-pill" data-src="./assets/screen-discover.jpg" data-alt="Beatzz Discover feed with Popular Hindi Songs, Trending English Songs, and New Releases" role="tab" aria-selected="false">Discover</button>
-              <button type="button" class="switch-pill" data-src="./assets/screen-collections.jpg" data-alt="Beatzz Music Collections grid with Romantic Ballads, Party Anthems, and more" role="tab" aria-selected="false">Collections</button>
-              <button type="button" class="switch-pill" data-src="./assets/screen-widget.jpg" data-alt="Beatzz Android home screen playback widget" role="tab" aria-selected="false">Widget</button>
-            </div>
-          </div>
+        <div class="gallery-grid">
+          <figure class="shot-card" data-lightbox="./assets/screen-home.jpg" data-caption="Home Feed — Quick filters (All, Music, Offline, For You), favorite artists, and Trending Now with mini-player">
+            <img src="./assets/screen-home.jpg" alt="Beatzz Home Feed" loading="lazy" />
+            <figcaption>
+              <strong>Home &amp; Trending</strong>
+              <span>Favorite artists &amp; quick filters</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lightbox="./assets/screen-search.jpg" data-caption="Search — Instant results across All, Featured, Audius, and Openverse with voice input and direct download icons">
+            <img src="./assets/screen-search.jpg" alt="Beatzz Search Screen" loading="lazy" />
+            <figcaption>
+              <strong>Smart Search</strong>
+              <span>Featured, Audius &amp; Openverse</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lightbox="./assets/screen-discover.jpg" data-caption="Discovery — Horizontal shelves for Popular Hindi Songs, Trending English Songs, and New Releases">
+            <img src="./assets/screen-discover.jpg" alt="Beatzz Discovery Shelves" loading="lazy" />
+            <figcaption>
+              <strong>Curated Charts</strong>
+              <span>Hindi, English &amp; New Releases</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lightbox="./assets/screen-collections.jpg" data-caption="Music Collections — Romantic Ballads, Party Anthems, Emotional Soul, Rap & Desi Beats, Classic Gold, and Gujarati Garba">
+            <img src="./assets/screen-collections.jpg" alt="Beatzz Music Collections" loading="lazy" />
+            <figcaption>
+              <strong>Mood Collections</strong>
+              <span>Curated genre &amp; vibe packs</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lightbox="./assets/screen-widget.jpg" data-caption="Home Screen Widget — Compact Material You playback controls right on your Android launcher">
+            <img src="./assets/screen-widget.jpg" alt="Beatzz Home Screen Widget" loading="lazy" />
+            <figcaption>
+              <strong>Home Widget</strong>
+              <span>Quick launcher controls</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -150,7 +183,7 @@
     <section id="features" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">Why Beatzz</span>
+          <span class="section-kicker">Features</span>
           <h2>Crafted in Kotlin for smooth daily listening</h2>
           <p>
             Every screen is designed around speed, clean dark-mode ergonomics, and quick access to the tracks you love.
@@ -242,61 +275,8 @@
       </div>
     </section>
 
-    <!-- Screenshots Gallery -->
-    <section id="screenshots" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker">App Preview</span>
-          <h2>Inside the Beatzz UI</h2>
-          <p>Click any screenshot below to inspect it in full size.</p>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="shot-card" data-lightbox="./assets/screen-home.jpg" data-caption="Home Feed — Quick filters (All, Music, Offline, For You), favorite artists, and Trending Now with mini-player">
-            <img src="./assets/screen-home.jpg" alt="Beatzz Home Feed" loading="lazy" />
-            <figcaption>
-              <strong>Home &amp; Trending</strong>
-              <span>Favorite artists &amp; quick filters</span>
-            </figcaption>
-          </figure>
-
-          <figure class="shot-card" data-lightbox="./assets/screen-search.jpg" data-caption="Search — Instant results across All, Featured, Audius, and Openverse with voice input and direct download icons">
-            <img src="./assets/screen-search.jpg" alt="Beatzz Search Screen" loading="lazy" />
-            <figcaption>
-              <strong>Smart Search</strong>
-              <span>Featured, Audius &amp; Openverse</span>
-            </figcaption>
-          </figure>
-
-          <figure class="shot-card" data-lightbox="./assets/screen-discover.jpg" data-caption="Discovery — Horizontal shelves for Popular Hindi Songs, Trending English Songs, and New Releases">
-            <img src="./assets/screen-discover.jpg" alt="Beatzz Discovery Shelves" loading="lazy" />
-            <figcaption>
-              <strong>Curated Charts</strong>
-              <span>Hindi, English &amp; New Releases</span>
-            </figcaption>
-          </figure>
-
-          <figure class="shot-card" data-lightbox="./assets/screen-collections.jpg" data-caption="Music Collections — Romantic Ballads, Party Anthems, Emotional Soul, Rap & Desi Beats, Classic Gold, and Gujarati Garba">
-            <img src="./assets/screen-collections.jpg" alt="Beatzz Music Collections" loading="lazy" />
-            <figcaption>
-              <strong>Mood Collections</strong>
-              <span>Curated genre &amp; vibe packs</span>
-            </figcaption>
-          </figure>
-
-          <figure class="shot-card" data-lightbox="./assets/screen-widget.jpg" data-caption="Home Screen Widget — Compact Material You playback controls right on your Android launcher">
-            <img src="./assets/screen-widget.jpg" alt="Beatzz Home Screen Widget" loading="lazy" />
-            <figcaption>
-              <strong>Home Widget</strong>
-              <span>Quick launcher controls</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
     <!-- Install Guide -->
-    <section id="install" class="section">
+    <section id="install" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker">Quick Setup</span>
@@ -363,8 +343,8 @@
         <span class="footer-note">Built in Kotlin for Android</span>
       </div>
       <div class="footer-links">
+        <a href="#screenshots">App Preview</a>
         <a href="#features">Features</a>
-        <a href="#screenshots">Screenshots</a>
         <a href="#install">Install Guide</a>
         <a href="./downloads/Beatzz.apk" download="Beatzz.apk" class="js-download-trigger">Download APK</a>
       </div>
